@@ -1,0 +1,26 @@
+name: KillCoins
+version: 1.0.0
+main: com.unstable.killcoins.KillCoinsPlugin
+api-version: '1.21'
+description: Coins for kills, a stats menu, a sidebar scoreboard and a kill leaderboard.
+author: Unstable Practice
+
+commands:
+  stats:
+    description: Open your stats menu, or another player's.
+    usage: /stats [player]
+  leaderboard:
+    description: Open the top killers leaderboard.
+    usage: /leaderboard
+    aliases: [lb, top]
+  sidebar:
+    description: Turn your sidebar scoreboard on or off.
+    usage: /sidebar
+  coins:
+    description: Show your coins. Admins can give, take or set coins.
+    usage: /coins [give|take|set] [player] [amount]
+
+permissions:
+  killcoins.admin:
+    description: Lets you give, take and set coins.
+    default: op

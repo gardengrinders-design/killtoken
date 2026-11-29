@@ -1,0 +1,17 @@
+# Coins a player gets for killing another player.
+coins-per-kill: 10
+
+# Stops kill farming: killing the same player again within this many seconds
+# gives no kill and no coins. Set to 0 to turn this off.
+same-victim-cooldown-seconds: 30
+
+# Text uses MiniMessage, for example <red>, <gold>, <bold>, <gradient:red:gold>.
+sidebar:
+  title: "<gold><bold>UNSTABLE PRACTICE"
+  footer: "<yellow>unstablepratice.mcserv.xyz"
+
+messages:
+  kill: "<green>+<coins> coins <gray>for killing <white><victim>"
+  cooldown: "<red>You already killed <victim> a moment ago, so this kill gave no coins."
+  sidebar-on: "<green>Sidebar turned on."
+  sidebar-off: "<gray>Sidebar turned off."
